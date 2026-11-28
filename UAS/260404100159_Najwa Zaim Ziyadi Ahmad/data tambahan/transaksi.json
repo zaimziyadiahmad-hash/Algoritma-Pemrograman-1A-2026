@@ -1,0 +1,60 @@
+[
+    {
+        "id": "TRX-1",
+        "nama": "Nrell",
+        "hp": "082127805853",
+        "masuk": 1795849886.3522148,
+        "selesai": 1795936286.3522148,
+        "paket": "Express",
+        "items": [
+            [
+                "Setrika Saja",
+                4.0,
+                5000,
+                20000.0,
+                "kg"
+            ]
+        ],
+        "total_kg": 4.0,
+        "total_pcs": 0,
+        "subtotal": 20000.0,
+        "biaya_express": 10000.0,
+        "diskon_persen": 0,
+        "diskon": 0.0,
+        "total": 30000.0,
+        "metode": "QRIS",
+        "bayar": 30000.0,
+        "kembalian": 0,
+        "kunjungan_ke": 1,
+        "status": "proses"
+    },
+    {
+        "id": "TRX-2",
+        "nama": "Nrell",
+        "hp": "082127805853",
+        "masuk": 1795850057.4404356,
+        "selesai": 1795936457.4404356,
+        "paket": "Express",
+        "items": [
+            [
+                "Selimut",
+                1,
+                15000,
+                15000,
+                "pcs"
+            ]
+        ],
+        "total_kg": 0,
+        "total_pcs": 1,
+        "subtotal": 15000,
+        "biaya_express": 7500.0,
+        "diskon_persen": 0,
+        "diskon": 0.0,
+        "total": 22500.0,
+        "metode": "Tunai",
+        "bayar": 50000.0,
+        "kembalian": 27500.0,
+        "kunjungan_ke": 2,
+        "status": "proses"
+    }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "LDR-20261126-001",
+    "hp": "085784178010",
+    "nama": "Ziyad",
+    "tanggal_masuk": "26-11-2026 13:27",
+    "masuk_iso": "2026-11-26T13:27:06.328849",
+    "estimasi_selesai": "29-11-2026 13:27",
+    "selesai_iso": "2026-11-29T13:27:06.328849",
+    "paket": "Reguler",
+    "lama_hari": 3,
+    "items": [
+      [
+        "Cuci Kering Lipat",
+        4.0,
+        "kg",
+        6000,
+        24000.0
+      ],
+      [
+        "Cuci + Setrika",
+        3.0,
+        "kg",
+        8000,
+        24000.0
+      ],
+      [
+        "Setrika Saja",
+        4.0,
+        "kg",
+        5000,
+        20000.0
+      ]
+    ],
+    "subtotal": 68000.0,
+    "biaya_express": 0.0,
+    "diskon_persen": 0,
+    "diskon": 0.0,
+    "total_normal": 68000.0,
+    "total": 68000.0,
+    "gratis": false,
+    "bayar": 100000.0,
+    "kembalian": 32000.0,
+    "kunjungan_ke": 1,
+    "status": "proses",
+    "diambil_pada": null
+  }
+]
